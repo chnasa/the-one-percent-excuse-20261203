@@ -9,8 +9,8 @@ import os
 import sys
 from pathlib import Path
 
-LINE = "My fan sounded like a jet engine all afternoon. At 1%, I am not dying. I am landing."
-# 84 chars / 84 bytes ASCII — inside the 1-200 char gate, and short for the
+LINE = "My jet-engine fan ate my last percent. At 1%, I am not dying. I am landing."
+# 75 chars / 75 bytes ASCII — inside the 1-200 char gate, and short for the
 # byte-size tie-break.
 
 
